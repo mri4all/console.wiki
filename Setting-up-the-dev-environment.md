@@ -45,10 +45,38 @@ Host mri4all
   LogLevel FATAL  
 ```
 
-- Now, click on “Connect to Host” again and select mri4all from the list. During the first run, select “Linux” as Operating system. VS Code will now install the server application inside the VM. Afterwards, click on Open Folder. The mri4all installation folder is at “/opt/mri4all/console”. You can also open a Terminal into the console using Terminal -> New Terminal
+- Now, click on “Connect to Host” again and select mri4all from the list. During the first run, select “Linux” as Operating system. VS Code will now install the server application inside the VM. Afterwards, click on "Open Folder". The mri4all installation folder is at “/opt/mri4all/console”. 
 
 ### Git Setup
 
+Since VS Code is running on your host computer, it will use the GitHub credentials stored on your host computer for authenticating commits to the MRI4ALL repositories. Thus, you don't need to enter any credentials within the VM. However, you need to let Git in the VM know your identity. Do do this, open a VM Terminal from within VS Code (using Terminal -> New Terminal). Then, type the following two commands:
+```
+git config --global user.name "Your Name"
+git config --global user.email "youremail@yourdomain.com"
+```
+Code pulls and commits can now be done using the "Source Control" tab on the left side of VS Code (third icon from top).
 
+### Starting MRI4ALL applications
+
+To start and test the MRI4ALL services, open a terminal in VS Code. Activate the Python virtual environment with the following command:
+```
+source /opt/mri4all/env/bin/activate
+```
+Now you can start any of the Python programs via "python programm.py". Running the UI services requires the graphical frontend (X11). To start and open the X11 UI, go to the VirtualBox VM window that appeared when you started the VM. It should show a text based login screen. Login with the username "vagrant" (password "vagrant"). On the command shell type:
+```
+startx
+```
+This should now start the XFCE window manager. Open a terminal shell ("Terminal Emulator" in the top-left menu), activate the Python virtual environment, and start the UI service with:
+```
+source /opt/mri4all/env/bin/activate
+cd /opt/mri4all/console/services/ui
+python main.py
+```
+Forms for the UI (.ui files) can be created/modified with the "Qt Creator" which provides a graphical form editor. Qt Creator can be started with:
+```
+qtcreator
+```
+
+ 
 
 
