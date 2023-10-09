@@ -1,6 +1,6 @@
 ## Setup of MRI4ALL development environment
 
-By going through these instructions, you will create a development environment for the MRI4ALL console software. It will create a new virtual machine (using VirtualBox), install all required dependencies, and checkout the latest version from the MRI4ALL repository. Programming work is best done using Visual Studio Code running on the host computer and connecting into the virtual machine via the "Remote SSH Extension".
+By going through these instructions, you will create a development environment for the MRI4ALL console software. It will create a new virtual machine (using VirtualBox), install all required dependencies, and checkout the latest version from the console repository. Programming work is best done using Visual Studio Code running on the host computer and connecting into the virtual machine via the "Remote SSH Extension".
 
 **NOTE:** These instructions have been written for systems with Intel/AMD CPUs (e.g., running Windows or Linux). Newer Apple Macintosh systems with M1 or M2 systems are not able to run regular virtual machines. For setting up a dev environment on those machines, Python and the needed packages need to be installed natively (without VM). Look inside the installation script install.sh to see the required packages. It is recommended to setup a separate virtual environment (venv) for Python before installing the packages. 
 
@@ -49,7 +49,7 @@ Host mri4all
 
 ### Git Setup
 
-Since VS Code is running on your host computer, it will use the GitHub credentials stored on your host computer for authenticating commits to the MRI4ALL repositories. Thus, you don't need to enter any credentials within the VM. However, you need to let Git in the VM know your identity. Do do this, open a VM Terminal from within VS Code (using Terminal -> New Terminal). Then, type the following two commands:
+Since VS Code is running on your host computer, it will use the GitHub credentials stored on your host computer for authenticating commits to the MRI4ALL repositories such as console. Thus, you don't need to enter any credentials within the VM. However, you need to let Git in the VM know your identity. Do do this, open a VM Terminal from within VS Code (using Terminal -> New Terminal). Then, type the following two commands:
 ```
 git config --global user.name "Your Name"
 git config --global user.email "youremail@yourdomain.com"
@@ -62,7 +62,7 @@ To start and test the MRI4ALL services, open a terminal in VS Code. Activate the
 ```
 source /opt/mri4all/env/bin/activate
 ```
-Now you can start any of the Python programs via "python programm.py". Running the UI services requires the graphical frontend (X11). To start and open the X11 UI, go to the VirtualBox VM window that appeared when you started the VM. It should show a text based login screen. Login with the username "vagrant" (password "vagrant"). On the command shell type:
+Now you can start any of the Python programs via "python program.py". Running the UI services requires the graphical frontend (X11). To start and open the X11 UI, go to the VirtualBox VM window that appeared when you started the VM. It should show a text based login screen. Login with the username "vagrant" (password "vagrant"). On the command shell type:
 ```
 startx
 ```
