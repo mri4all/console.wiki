@@ -81,4 +81,22 @@ qtcreator
 
 After shutting down the VM ("vagrant up"), the configuration of the VM can be modified via the VirtualBox GUI. Select the VM in the list and click on "Settings". To make the graphics display faster, click on "Display" and select "Graphics Controller: VMSVGA" and "Enable 3D Acceleration". Depending on your computer's configuration, you can assign more memory and CPU cores to the VM on the "System" page. 
  
+### Tweaks
+
+#### Adding venv to Bash script
+
+If you plan to only use the main development location for the MRI4ALL console software, consider adding the following line to the .bashrc file in your home folder. This way, the virtual Python environment is automatically selected when open a shell. You can edit the .bashrc file with the "nano" command:
+```
+cd ~
+nano .bashrc
+```
+Insert the following line at the end of the file and save:
+```
+source /opt/mri4all/env/bin/activate
+```
+
+
+
+
+
 
