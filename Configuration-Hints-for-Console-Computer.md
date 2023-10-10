@@ -1,0 +1,62 @@
+**Note:** These configuration hints are only needed for setting up the MRI4ALL console software on an actual console computer. They are **not needed** for getting started with the development using the dev environment.
+
+### Add Users
+
+* Create users mri4all and mri4all_admin (only this one should have sudo permissions)
+* Install all needed packages using the mri4all_admin account. This can be done by running the install script "sudo install.sh" (but change MRI4ALL_USER to mri4all!)
+
+### Setup GNOME Styling
+
+* Create file ~/.config/gtk-3.0/gtk.css and add following content:
+
+```
+.titlebar, headerbar, UnityDecoration.top {
+    background: #262c44;
+    color: #FFF;
+    border: 1px solid #262c44;
+}
+
+.titlebar:backdrop, headerbar:backdrop {
+    background: #333333;
+    color: #807D78;
+}
+
+decoration {
+  border: 1px solid #262c44;
+  background: #262c44;
+}
+
+headerbar {
+  border-radius: 0px;
+}
+
+.titlebar,
+.titlebar .background, * {
+  border-top-left-radius: 0px;
+  border-top-right-radius: 0px;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+```
+
+* Disable window transparency with:
+```
+transset 0
+```
+* Use "Extension Manager" to disable icons on the home screen.
+
+* Set the lock screen background according to https://linuxconfig.org/ubuntu-22-04-change-login-screen-background
+
+### Create Startup Script
+
+Create start script "run_mri4all.sh" in /home/mri4all with content:
+```
+#!/bin/bash
+source /opt/mri4all/env/bin/activate
+cd /opt/mri4all/console
+python run_ui.py
+```
+Add the script as startup program by pressing ALT-F2 and typing "gnome-session-properties". Create an entry for the startup script.
+
+
+
