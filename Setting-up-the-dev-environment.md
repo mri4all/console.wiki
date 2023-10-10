@@ -8,9 +8,9 @@ By going through these instructions, you will create a development environment f
 
 The virtual machine runs under VirtualBox and is provisioned using the open-source tool Vagrant. Both tools first need to be installed on your host computer.
 
-- Install VirtualBox from https://www.virtualbox.org
+- Install VirtualBox from https://www.virtualbox.org (7.0.10 or later)
 
-- Install Vagrant from https://www.vagrantup.com
+- Install Vagrant from https://www.vagrantup.com (2.3.7 or later)
 
 - Create folder for MRI4ALL VM, e.g. C:\mri4all
 
