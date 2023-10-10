@@ -4,6 +4,8 @@ Here, you can find installation, development, and usage information about the MR
 
 To get started, you should first install the [Development Environment](https://github.com/mri4all/console/wiki/Setting-up-the-dev-environment).
 
+Before submitting code to our repositories, please review the [Submission Guidelines](https://github.com/mri4all/console/wiki/Guidelines-for-submitting-code).
+
 ## Folder structure
 
 After you have setup the development environment, you should see the following folder structure (either when connecting to the dev environment via Visual Studio Code or when opening the graphical X11 shell).
