@@ -2,9 +2,9 @@
 
 Here, you can find installation, development, and usage information about the MRI4ALL console software.
 
-To get started, you should first install the [Development Environment](https://github.com/mri4all/console/wiki/Setting-up-the-dev-environment).
-
 Before submitting code to our repositories, please review the [Submission Guidelines](https://github.com/mri4all/console/wiki/Guidelines-for-submitting-code).
+
+To get started, you should first install the [Development Environment](https://github.com/mri4all/console/wiki/Setting-up-the-dev-environment).
 
 ## Folder structure
 
