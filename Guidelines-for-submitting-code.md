@@ -22,6 +22,23 @@ Please only commit code that does not produce any Mypy errors. Sometimes, Mypy c
 from PyQt5.QtGui import *  # type: ignore
 ```
 
+### Additional Requests
+
+1. Follow coding standards (PEP8)[https://peps.python.org/pep-0008/] as much as you can
+
+2. Use consistent and meaningful variable & function names​
+
+3. Add comments to the code (unless trivial to understand)​
+
+4. Use tools like mypy, Pylint, and GitHub Co-Pilot ​
+
+5. Double-check code before pushing to GitHub​
+
+6. Actively report, assign, and fix issues on GitHub (use the Slack integration!) ​
+
+7. Read the readme :) and chat with the team​
+
+8. Please add information to the wiki ​
 
 
 
