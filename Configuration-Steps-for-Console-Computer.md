@@ -1,4 +1,4 @@
-**Note:** These configuration hints are only needed for setting up the MRI4ALL console software on an actual console computer. They are **not needed** for getting started with the development using the dev environment.
+**Note:** These configuration steps are only needed for setting up the MRI4ALL console software on an actual console computer. They are **not needed** for getting started with the development using the dev environment.
 
 ### Add Users
 
