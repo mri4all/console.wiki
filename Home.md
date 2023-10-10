@@ -27,7 +27,7 @@ Within the console folder, you can see the following structure:
 /opt/mri4all/console/services/ui    -- User interface service (requires X11 shell)
 ```
 
-To start the services in the development environment, use the following commands (on the actual console computer, the services will be running as systemd services and don't need to be started manually). To run the services in parallel, you need to either open multiple shells or start them as detached processes (by putting an & sign behind the command).
+To start the services in the development environment, use the following commands (on the actual console computer, the services will be running as systemd services and don't need to be started manually). To run the services in parallel, you need to either open multiple shells or start them as detached processes (by putting an "&" behind the command).
 ```
 source /opt/mri4all/env/bin/activate
 cd /opt/mri4all/console
