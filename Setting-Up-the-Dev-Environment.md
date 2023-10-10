@@ -79,7 +79,7 @@ qtcreator
 
 ### Advanced VM settings
 
-After shutting down the VM ("vagrant up"), the configuration of the VM can be modified via the VirtualBox GUI. Select the VM in the list and click on "Settings". To make the graphics display faster, click on "Display" and select "Graphics Controller: VMSVGA" and "Enable 3D Acceleration". Depending on your computer's configuration, you can assign more memory and CPU cores to the VM on the "System" page. 
+After shutting down the VM ("vagrant halt"), the configuration of the VM can be modified via the VirtualBox GUI. Select the VM in the list and click on "Settings". To make the graphics display faster, click on "Display" and select "Graphics Controller: VMSVGA" and "Enable 3D Acceleration". Depending on your computer's configuration, you can assign more memory and CPU cores to the VM on the "System" page. 
  
 ### Tweaks
 
