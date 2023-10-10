@@ -95,6 +95,17 @@ Insert the following line at the end of the file and save:
 source /opt/mri4all/env/bin/activate
 ```
 
+#### Selecting correct Python environment in Visual Studio Code
+
+By default, VS Code does not know which Python virtual environment to use for checking (lynting) the MRI4ALL code and will use the default Python version. Because PyQt gets installed in the virtual environment, it cannot resolve the Qt references (Qt references are underlined in yellow). This can be solved by selecting the correct Python interpreter in Visual Studio Code.
+
+* Press CTRL-SHIT-P to open the VS Code Commandshell. 
+* Type in "Python: Select Interpreter".
+* Select "Enter interpreter path..."
+* Select "/opt/mri4all/env/bin/python"
+
+Afterwards, the yellow underlining of Qt references should be gone.
+
 
 
 
