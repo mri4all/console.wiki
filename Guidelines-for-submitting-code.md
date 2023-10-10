@@ -24,7 +24,7 @@ from PyQt5.QtGui import *  # type: ignore
 
 ### Additional Requests
 
-1. Follow coding standards (PEP8)[https://peps.python.org/pep-0008/] as much as you can
+1. Follow coding standards [PEP8](https://peps.python.org/pep-0008) as much as you can
 
 2. Use consistent and meaningful variable & function names​
 
