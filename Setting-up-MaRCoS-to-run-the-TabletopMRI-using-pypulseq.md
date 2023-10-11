@@ -1,4 +1,10 @@
-This page details a one-stop shop, step-by-step setup with screenshots of outputs to get started with RedPitaya SDR Lab 122-16 to use as an MR scanner control device
+### Requirements:
+* Hardware - Redpitaya 122-16, Tabletop MRI
+* Software packages - console software 
+
+This page intends to be a: 
+     * one-stop shop, 
+     * step-by-step recipe with screenshots of outputs 
 
 ### Connect Redpitaya to your computer
 
