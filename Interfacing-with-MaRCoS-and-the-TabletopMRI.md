@@ -1,11 +1,11 @@
-# MaRCoS setup
+### MaRCoS setup
 
-# MaRCoS Tabletop connections
+### MaRCoS Tabletop connections
 
-# Tabletop cabling
+### Tabletop cabling
 
-# Tabletop config file 
+### Tabletop config file 
 
-# Calibration scans, expected outputs and likely bugs encountered
+### Calibration scans, expected outputs and likely bugs encountered
 
 
