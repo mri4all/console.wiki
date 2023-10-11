@@ -47,16 +47,23 @@ transset 0
 
 * Set the lock screen background according to https://linuxconfig.org/ubuntu-22-04-change-login-screen-background
 
+* Set the left Gnome panel to hide automatically (otherwise, it causes problems with the main menu when automatically starting the app)
+
 ### Create Startup Script
 
-Create start script "run_mri4all.sh" in /home/mri4all with content:
+Create start script "run_mri4all.sh" in /home/mri4all with content (also found in /installation folder):
 ```
 #!/bin/bash
 source /opt/mri4all/env/bin/activate
 cd /opt/mri4all/console
 python run_ui.py
+gnome-session-quit --logout --force
 ```
 Add the script as startup program by pressing ALT-F2 and typing "gnome-session-properties". Create an entry for the startup script.
 
+### Install Services
+
+* Copy the files mri4all_acq.service and mri4all_recon.service from the /installation folder into /etc/systemd/system
+* Copy the file mri4all-sudoers from /installation into /etc/sudoers.d/
 
 
