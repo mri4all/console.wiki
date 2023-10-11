@@ -3,8 +3,8 @@
 * Software packages - console software 
 
 This page intends to be a: 
-     * one-stop shop, 
-     * step-by-step recipe with screenshots of outputs 
+* one-stop shop, 
+* step-by-step recipe with screenshots of outputs 
 
 ### Connect Redpitaya to your computer
 
