@@ -106,6 +106,22 @@ By default, VS Code does not know which Python virtual environment to use for ch
 
 Afterwards, the yellow underlining of Qt references should be gone.
 
+#### Getting files in/out of the Dev Environment
+
+If you want to copy files into the Dev Environment (e.g., image files that should be added to the repository), copy them to the Vagrant folder on your host computer (where you had placed the Vagrantfile and install.sh files). This folder is automatically mounted into the VM under the path **/vagrant**, so that you can then access the files from within the VM (e.g., in a VS Code Terminal or in the X11 window). Using this mechanism, you can also get files out of the VM.
+
+If you want to add small text files (e.g., a source code file that you want to add to the repo), you can also drag-and-drop it to the left "Explorer" bar of Visual Studio Code.
+
+#### Restarting the X11 environment
+
+If there should be problems with the X11 window (this sometimes happens when Bidirectional Drag-and-Drop is enabled in VirtualBox -- so it's better to keep that option off), you can restart the XFCE4 window manager by pressing Alt-F4 and selecting "Logout". Afterwards, you can restart the window manager with "startx" again.
+
+
+
+
+
+
+
 
 
 
