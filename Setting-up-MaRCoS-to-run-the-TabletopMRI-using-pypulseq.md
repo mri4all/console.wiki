@@ -41,7 +41,8 @@ Again, use the root password from above
 
 Once you are connected to the Redpitaya, type: 
 `~/marcos_server `
-The server should start and your screen should look like this
+
+The server should start, and your screen should show:
 <img width="612" alt="image" src="https://github.com/mri4all/console/assets/30870273/5103f2ff-f1e8-4a39-bad7-01c2614275af">
 
 Testing server:
