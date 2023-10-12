@@ -10,7 +10,7 @@ This page intends to be a:
 
 Connect the Redpitaya board to your computer using the LAN cable (red color). After 30 seconds, open your internet browser and type in the address provided on your Redpitaya
 
-The browser should look like this: 
+The browser should look like the below; select the "System" button: 
 ![image](https://github.com/mri4all/console/assets/30870273/97c87ed3-9b74-4cb3-97f0-c2506c1f8381)
 
 Choose the network manager:
