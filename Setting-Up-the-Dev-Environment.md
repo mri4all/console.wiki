@@ -14,7 +14,7 @@ The virtual machine runs under VirtualBox and is provisioned using the open-sour
 
 - Create folder for MRI4ALL VM, e.g. C:\mri4all
 
-- Download the files "Vagrantfile" and "install.sh" from the MRI4ALL console repository (https://github.com/mri4all/console/tree/hackathon) and copy them into folder 
+- Download the files "Vagrantfile" and "install.sh" from the MRI4ALL console repository (https://github.com/mri4all/console/tree/hackathon) and copy them into folder (*Note::* Make sure that the browser does not add any extension to the file "Vagrantfile") 
 
 - Open a command shell and go to the folder (e.g., cd C:\mri4all)
 
@@ -62,15 +62,15 @@ To start and test the MRI4ALL services, open a terminal in VS Code. Activate the
 ```
 source /opt/mri4all/env/bin/activate
 ```
-Now you can start any of the Python programs via "python program.py". Running the UI services requires the graphical frontend (X11). To start and open the X11 UI, go to the VirtualBox VM window that appeared when you started the VM. It should show a text based login screen. Login with the username "vagrant" (password "vagrant"). On the command shell type:
+Now you can start any of the Python programs in the folder /opt/mri4all/console (e.g., "python run_acq.py" for the acquisition service). Running the UI services requires the graphical frontend (X11). To start and open the X11 UI, go to the VirtualBox VM window that appeared when you started the VM. It should show a text based login screen. Login with the username "vagrant" (password "vagrant"). On the command shell type:
 ```
 startx
 ```
 This should now start the XFCE window manager. Open a terminal shell ("Terminal Emulator" in the top-left menu), activate the Python virtual environment, and start the UI service with:
 ```
 source /opt/mri4all/env/bin/activate
-cd /opt/mri4all/console/services/ui
-python main.py
+cd /opt/mri4all/console
+python run_ui.py
 ```
 Forms for the UI (.ui files) can be created/modified with the "Qt Creator" which provides a graphical form editor. Qt Creator can be started with:
 ```
