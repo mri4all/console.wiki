@@ -27,7 +27,7 @@ You are now ready to install the MaRCoS on RedPitaya
 
 Download the MaRCoS code from [here](https://github.com/vnegnev?tab=repositories). Download all repositories with the pattern marcos_<> and flocra-pulseq
 
-After every power-up, do:
+After every power-up, do: <br/>
 **Step 1:** From client computer - from marcos_extras: 
 `./copy_bitstream.sh 169.254.188.86 rp-122`
 The root password is root
@@ -45,8 +45,8 @@ Once you are connected to the Redpitaya, type:
 The server should start, and your screen should show:
 <img width="612" alt="image" src="https://github.com/mri4all/console/assets/30870273/5103f2ff-f1e8-4a39-bad7-01c2614275af">
 
-Testing server:
-**Step 3:** From marcos_client folder, type:
+**Step 3** Testing server:
+ From marcos_client folder, type:
 
 `python -m unittest test_server.ServerTest`
 runs in terminal, IDE fails; check for specific tests like version - s: skip, . : passed, F: failed
