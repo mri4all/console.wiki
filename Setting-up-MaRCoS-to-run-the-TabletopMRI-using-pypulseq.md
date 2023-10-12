@@ -32,7 +32,7 @@ After every power-up, do: <br/>
 `./copy_bitstream.sh 169.254.188.86 rp-122`
 The root password is root
 Make sure marcos_client/local_config.py is also updated with your IP address for the Redpitaya
-The output should look like below:
+Sample output:
 <img width="612" alt="image" src="https://github.com/mri4all/console/assets/30870273/ee1cb729-a616-4b8c-b860-54d362beef8a">
 
 **Step 2:** Access the RedPitaya using a terminal/command window, replace your IP from Redpitaya setup and type below
