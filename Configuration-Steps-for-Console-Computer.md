@@ -66,4 +66,9 @@ Add the script as startup program by pressing ALT-F2 and typing "gnome-session-p
 * Copy the files mri4all_acq.service and mri4all_recon.service from the /installation folder into /etc/systemd/system
 * Copy the file mri4all-sudoers from /installation into /etc/sudoers.d/
 
+### IP Setting for Red Pitaya
+
+In the IPv4 properties for the Wired Connection, the Method needs to be set to "Shared to other computers". Otherwise, the system will not be able to connect with the Red Pitaya board.
+
+
 
