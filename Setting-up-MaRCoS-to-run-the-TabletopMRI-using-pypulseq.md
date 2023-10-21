@@ -34,7 +34,9 @@ The root password is root
 Make sure marcos_client/local_config.py is also updated with your IP address for the Redpitaya
 Sample output:
 <img width="612" alt="image" src="https://github.com/mri4all/console/assets/30870273/ee1cb729-a616-4b8c-b860-54d362beef8a">
-**if it doesn't work, try `./marcos_setup.sh 169.254.188.86 rp-122`**
+
+if it doesn't work, try `./marcos_setup.sh 169.254.188.86 rp-122`
+
 **Step 2:** Access the RedPitaya using a terminal/command window, replace your IP from Redpitaya setup and type below
 `ssh root@169.254.188.86`
 Again, use the root password from above
