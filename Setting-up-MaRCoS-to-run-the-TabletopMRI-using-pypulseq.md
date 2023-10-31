@@ -72,4 +72,7 @@ This is an important exercise to understand how MaRCoS plays the pulses you pres
 
 ### Calibration scans, expected outputs and likely bugs encountered
 
+## Requesting the IP4 address from command-line
+
+`curl http://rp-f09a0f.local/get_eth0_status`
 
