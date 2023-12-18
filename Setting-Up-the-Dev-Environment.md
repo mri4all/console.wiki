@@ -14,7 +14,7 @@ The virtual machine runs under VirtualBox and is provisioned using the open-sour
 
 - Create folder for MRI4ALL VM, e.g. C:\mri4all
 
-- Download the files "Vagrantfile" and "install.sh" from the MRI4ALL console repository (https://github.com/mri4all/console/tree/hackathon) and copy them into folder (*Note::* Make sure that the browser does not add any extension to the file "Vagrantfile") 
+- Download the files "Vagrantfile" and "install.sh" from the MRI4ALL console repository (https://github.com/mri4all/console/tree/main/installation) and copy them into folder (*Note::* Make sure that the browser does not add any extension to the file "Vagrantfile") 
 
 - Open a command shell and go to the folder (e.g., cd C:\mri4all)
 
