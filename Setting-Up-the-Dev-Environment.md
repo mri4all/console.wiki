@@ -1,3 +1,6 @@
+## Note ##
+This is NOT for the console computer but your personal laptop or PC
+
 ## Setup of MRI4ALL development environment
 
 By going through these instructions, you will create a development environment for the MRI4ALL console software. It will create a new virtual machine (using VirtualBox), install all required dependencies, and checkout the latest version from the console repository. Programming work is best done using Visual Studio Code running on the host computer and connecting into the virtual machine via the "Remote SSH Extension".
