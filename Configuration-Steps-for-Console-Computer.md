@@ -3,7 +3,7 @@
 ### Add Users
 
 * Create users mri4all and mri4all_admin (only this one should have sudo permissions)
-* Install all needed packages using the mri4all_admin account. This can be done by running the install script "sudo install.sh" (but change MRI4ALL_USER to mri4all! Particularly, change `MRI4ALL_USER=vagrant` to `MRI4ALL_USER=mri4all`)
+* Install all needed packages using the mri4all_admin account. This can be done by running the install script "sudo ./install.sh" (but change MRI4ALL_USER to mri4all! Particularly, change `MRI4ALL_USER=vagrant` to `MRI4ALL_USER=mri4all`)
 
 ### Setup GNOME Styling
 
