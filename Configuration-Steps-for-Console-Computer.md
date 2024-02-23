@@ -76,10 +76,7 @@ By default, the PyQtGraph library, which is used for displaying the reconstructe
 
 Open the following file: /opt/mri4all/env/lib/python3.10/site-packages/pyqtgraph/graphicsItems/ImageItem.py
 
-Find the function 
-'''
-def paint(self, p, *args):
-'''
+Find the function ```def paint(self, p, *args):```
 and insert the following line before the p.drawImage function:
 ```
 p.setRenderHints(QtGui.QPainter.SmoothPixmapTransform|QtGui.QPainter.Antialiasing)
