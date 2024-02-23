@@ -70,5 +70,18 @@ Add the script as startup program by pressing ALT-F2 and typing "gnome-session-p
 
 In the IPv4 properties for the Wired Connection, the Method needs to be set to "Shared to other computers". Otherwise, the system will not be able to connect with the Red Pitaya board.
 
+#### Bilinear Interpolation for Viewers
 
+By default, the PyQtGraph library, which is used for displaying the reconstructed DICOM images in the UI, uses a nearest-neighbor interpolation. Therefore, the images look blocky. To enable bilinear interpolation, the code of the PyQtGraph library needs to be patched (after installing the Python dependencies via pip).
 
+Open the following file: /opt/mri4all/env/lib/python3.10/site-packages/pyqtgraph/graphicsItems/ImageItem.py
+
+Find the function 
+'''
+def paint(self, p, *args):
+'''
+and insert the following line before the p.drawImage function:
+```
+p.setRenderHints(QtGui.QPainter.SmoothPixmapTransform|QtGui.QPainter.Antialiasing)
+p.drawImage(QtCore.QRectF(0,0,*shape), self.qimage)
+```
