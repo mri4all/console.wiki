@@ -1,5 +1,5 @@
 ### Requirements:
-* Hardware - Redpitaya 122-16, Tabletop MRI
+* Hardware - Redpitaya 122-16
 * Software packages - console software 
 
 This page intends to be a: 
