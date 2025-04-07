@@ -42,37 +42,11 @@ if it doesn't work, try `./marcos_setup.sh 169.254.188.86 rp-122`
 Again, use the root password from above
 
 Once you are connected to the Redpitaya, type: 
-`~/marcos_server `
+`~/marcos_server`
 
 The server should start, and your screen should show:
 <img width="612" alt="image" src="https://github.com/mri4all/console/assets/30870273/5103f2ff-f1e8-4a39-bad7-01c2614275af">
 
-**Step 3** Testing server:
- From marcos_client folder, type:
-
-`python -m unittest test_server.ServerTest`
-runs in terminal, IDE fails; check for specific tests like version - s: skip, . : passed, F: failed
-Here is a sample output
-![image](https://github.com/mri4all/console/assets/30870273/416a4e96-b1e5-4d10-8899-bcdd6e38f9fb)
- 
-**Step 4:** From marcos_experiments: edit external.py for path of marcos_client
-For example, here is one way if marcos_client is part of the main folder you are running your scripts from
-`import sys
-sys.path.append("../marcos_client")`
-
-**Step 5:** Run my_first_experiment.py
-This is an important exercise to understand how MaRCoS plays the pulses you prescribe. At this stage, you will only receive noise, as expected! Here is a sample of pulses prescribed and noise received.
-![image](https://github.com/mri4all/console/assets/30870273/f824dc5b-aa52-437a-97fe-ac835c54bd40)
-
-### MaRCoS Tabletop connections
-
-### Tabletop cabling
-
-### Tabletop config file 
-
-### Calibration scans, expected outputs and likely bugs encountered
-
 ## Requesting the IP4 address from command-line
 
 `curl http://rp-f09a0f.local/get_eth0_status`
-
