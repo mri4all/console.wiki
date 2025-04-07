@@ -23,7 +23,7 @@ You are now ready to install the MaRCoS on RedPitaya
 
 Clone the MRI4ALL console repository and go to the subfolder:
 ```
-console/external/marcos_extras
+/opt/mri4all/console/external/marcos_extras
 ```
 
 After every power-up of the Red Pitaya, execute the following steps (replacing the shown IP address with the IP of your RP board): <br/>
@@ -34,13 +34,13 @@ Make sure marcos_client/local_config.py is also updated with your IP address for
 Sample output:
 <img width="612" alt="image" src="https://github.com/mri4all/console/assets/30870273/ee1cb729-a616-4b8c-b860-54d362beef8a">
 
-if it doesn't work, try `./marcos_setup.sh 169.254.188.86 rp-122`
+If it doesn't work, try `./marcos_setup.sh 169.254.188.86 rp-122`
 
-**Step 2:** Access the RedPitaya using a terminal/command window, replace your IP from Redpitaya setup and type below
+**Step 2:** Access the Red Pitaya using a terminal/command window, replace your IP from Red Pitaya setup and type below
 `ssh root@169.254.188.86`
-Again, use the root password from above
+Again, use the password "root" from above.
 
-Once you are connected to the Redpitaya, type: 
+Once you are connected to the Red Pitaya, type: 
 `~/marcos_server`
 
 The server should start, and your screen should show:
