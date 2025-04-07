@@ -25,12 +25,15 @@ You are now ready to install the MaRCoS on RedPitaya
 * For quickstart, please see [this](https://github.com/orgs/mri4all/discussions/3) discussion
 * For another detailed wiki, please visit MaRCoS [here](https://github.com/vnegnev/marcos_extras/wiki)
 
-Download the MaRCoS code from [here](https://github.com/vnegnev?tab=repositories). Download all repositories with the pattern marcos_<> and flocra-pulseq
+Clone the MRI4ALL console repository and go to the subfolder:
+```
+console/external/marcos_extras
+```
 
-After every power-up, do: <br/>
+After every power-up of the Red Pitaya, execute the following steps (replacing the shown IP address with the IP of your RP board): <br/>
 **Step 1:** From client computer - from marcos_extras: 
 `./copy_bitstream.sh 169.254.188.86 rp-122`
-The root password is root
+The root password is "root" (this has to be entered multiple time)
 Make sure marcos_client/local_config.py is also updated with your IP address for the Redpitaya
 Sample output:
 <img width="612" alt="image" src="https://github.com/mri4all/console/assets/30870273/ee1cb729-a616-4b8c-b860-54d362beef8a">
