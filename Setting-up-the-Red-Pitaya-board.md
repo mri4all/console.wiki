@@ -2,10 +2,6 @@
 * Hardware - Redpitaya 122-16
 * Software packages - console software 
 
-This page intends to be a: 
-* one-stop shop, 
-* step-by-step recipe with screenshots of outputs 
-
 ### Connect Redpitaya to your computer
 
 Connect the Redpitaya board to your computer using the LAN cable (red color). After 30 seconds, open your internet browser and type in the address provided on your Redpitaya
