@@ -17,8 +17,7 @@ You should now be able to get the IP address for your Redpitaya:
 
 You are now ready to install the MaRCoS on RedPitaya
 
-### MaRCoS setup
-* For quickstart, please see [this](https://github.com/orgs/mri4all/discussions/3) discussion
+### MaRCoS setup - related resources
 * For another detailed wiki, please visit MaRCoS [here](https://github.com/vnegnev/marcos_extras/wiki)
 
 Clone the MRI4ALL console repository and go to the subfolder:
